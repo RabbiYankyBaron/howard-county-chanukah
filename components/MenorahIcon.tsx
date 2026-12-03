@@ -9,7 +9,7 @@ export default function MenorahIcon({ className }: { className?: string }) {
   const SP = 2.0;
   const NODE = 15; // convergence node
   const BASE = 20.5;
-  const SHAMASH = ROW - 2.8; // raised shamash cup
+  const SHAMASH = ROW - 1.4; // shamash in the row (grounded), set apart by a larger flame
 
   const branchXs = [CX - 4 * SP, CX - 3 * SP, CX - 2 * SP, CX - 1 * SP, CX + 1 * SP, CX + 2 * SP, CX + 3 * SP, CX + 4 * SP];
 

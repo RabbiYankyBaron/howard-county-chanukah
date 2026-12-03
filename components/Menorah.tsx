@@ -25,7 +25,7 @@ export default function Menorah({ force }: { force?: number }) {
   const SP = 30; // horizontal spacing between arms
   const NODE_Y = 156; // single convergence node on the stem
   const BASE_Y = 200;
-  const SHAMASH_Y = ROW_Y - 16; // shamash cup, raised above the row
+  const SHAMASH_Y = ROW_Y; // shamash cup sits in the row, grounded on the stem (taller candle sets it apart)
 
   // 8 branch candle x-positions, ordered right→left for lighting fill.
   const branchXs = [CX + 4 * SP, CX + 3 * SP, CX + 2 * SP, CX + 1 * SP, CX - 1 * SP, CX - 2 * SP, CX - 3 * SP, CX - 4 * SP];
@@ -88,7 +88,7 @@ export default function Menorah({ force }: { force?: number }) {
 }
 
 function Candle({ x, cupY, lit, tall, delay }: { x: number; cupY: number; lit: boolean; tall?: boolean; delay: number }) {
-  const h = tall ? 30 : 22;
+  const h = tall ? 38 : 22;
   const top = cupY - h;
   return (
     <g>
