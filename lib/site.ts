@@ -16,7 +16,10 @@ export const CONTACT_NAME = 'Rabbi Yanky Baron';
 export const CONTACT_EMAIL = 'rabbi@chabadellicottcity.com';
 export const CONTACT_PHONE = '443-676-3837';
 
-export const POWERED_BY = 'Chabad of Ellicott City';
+// Main Chabad center (Lubavitch Center).
+export const ADDRESS = '770 Howes Lane, Columbia, MD 21044';
+
+export const POWERED_BY = 'Chabad Lubavitch of Howard County';
 
 // Social / external pages. TODO: confirm/replace placeholders.
 export const SOCIAL = {

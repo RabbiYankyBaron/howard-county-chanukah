@@ -6,6 +6,7 @@ import {
   CONTACT_NAME,
   CONTACT_EMAIL,
   CONTACT_PHONE,
+  ADDRESS,
   POWERED_BY,
   SOCIAL,
 } from '@/lib/site';
@@ -61,6 +62,16 @@ export default function Footer() {
               <li>
                 <a href={`tel:${CONTACT_PHONE.replace(/[^0-9]/g, '')}`} className="hover:text-glow transition-colors">
                   {CONTACT_PHONE}
+                </a>
+              </li>
+              <li>
+                <a
+                  href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(ADDRESS)}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-glow transition-colors"
+                >
+                  {ADDRESS}
                 </a>
               </li>
             </ul>

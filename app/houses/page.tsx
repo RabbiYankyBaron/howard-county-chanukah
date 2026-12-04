@@ -43,13 +43,37 @@ export default function HousesPage() {
               <dl className="mt-6 space-y-2 text-sm">
                 <div className="flex gap-2">
                   <dt className="text-cream/45">📍 Address:</dt>
-                  <dd className="text-cream/80">{house.address ?? 'Coming soon — contact us for details'}</dd>
+                  <dd className="text-cream/80">
+                    {house.mapQuery ? (
+                      <a
+                        href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(house.mapQuery)}`}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="hover:text-glow transition-colors"
+                      >
+                        {house.address}
+                      </a>
+                    ) : (
+                      house.address ?? 'Coming soon — contact us for details'
+                    )}
+                  </dd>
                 </div>
                 <div className="flex gap-2">
                   <dt className="text-cream/45">🕯️ Hours:</dt>
                   <dd className="text-cream/80">{house.hours ?? 'Nightly during Chanukah — details coming soon'}</dd>
                 </div>
               </dl>
+
+              {house.facebook && (
+                <a
+                  href={house.facebook}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-royal mt-6 self-start !px-5 !py-2.5 text-sm"
+                >
+                  Times & photos on Facebook →
+                </a>
+              )}
             </div>
           ))}
         </div>

@@ -23,13 +23,13 @@ export const metadata: Metadata = {
     template: '%s | Howard County Chanukah',
   },
   description:
-    'Light up Howard County with joy, festivity, and Jewish pride for all eight nights of Chanukah. Public menorah lightings, parties, and celebrations across the county — Dec 4–12, 2026. Powered by Chabad of Ellicott City.',
+    'Light up Howard County with joy, festivity, and Jewish pride for all eight nights of Chanukah. Public menorah lightings, parties, and celebrations across the county — Dec 4–12, 2026. Powered by Chabad Lubavitch of Howard County.',
   keywords: [
     'Howard County Chanukah',
     'Chanukah 2026',
     'Hanukkah Howard County',
     'menorah lighting',
-    'Chabad of Ellicott City',
+    'Chabad Lubavitch of Howard County',
     'Columbia MD Chanukah',
     'Ellicott City Chanukah',
     'Festival of Lights',

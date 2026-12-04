@@ -33,7 +33,6 @@ export const EVENTS: ChanukahEvent[] = [
     email: 'rabbi@youngjewishcolumbia.com',
     rsvp: 'https://www.youngjewishcolumbia.com/tools/events/register_cdo/eventid/24351',
     tag: 'Young Professionals',
-    featured: true,
   },
   {
     id: 'chanuka-pajamaka',
@@ -50,7 +49,6 @@ export const EVENTS: ChanukahEvent[] = [
     email: 'info@jewishhowardcounty.com',
     rsvp: 'https://www.jewishhowardcounty.com/tools/events/register_cdo/eventid/24424',
     tag: 'Families',
-    featured: true,
   },
   {
     id: 'chanukah-on-ice',
@@ -148,6 +146,101 @@ export const EVENTS: ChanukahEvent[] = [
     tag: 'Everyone',
     featured: true,
   },
+  {
+    id: 'ec-50plus-party',
+    title: 'Ellicott City 50+ Center Pre-Chanukah Party',
+    description:
+      'Celebrate the magic of the menorah with stories of the Maccabees, music, games, and kosher jelly donuts — with Rabbi Baron, in partnership with the Howard County Office on Aging. Free admission.',
+    date: '12/4/2026',
+    time: '11:00 AM–12:00 PM',
+    location: 'Ellicott City 50+ Center, 9401 Frederick Rd, Ellicott City, MD 21042',
+    mapQuery: '9401 Frederick Rd, Ellicott City, MD 21042',
+    host: 'Chabad of Ellicott City',
+    phone: '443-676-3837',
+    email: 'info@chabadellicottcity.com',
+    rsvp: 'https://www.chabadellicottcity.com/tools/events/register_cdo/eventid/24194',
+    tag: '50+',
+  },
+  {
+    id: 'heartland-senior',
+    title: 'Heartland Senior Living Chanukah Celebration',
+    description:
+      'A fun-filled morning of latkes and doughnuts, giveaways and prizes, and a visit from Judah the Maccabee — music, light, and community spirit. Free and open to all.',
+    date: '12/6/2026',
+    time: '1:00–2:00 PM',
+    location: 'HeartLands Senior Living, 3004 North Ridge Road, Ellicott City, MD 21043',
+    mapQuery: '3004 North Ridge Road, Ellicott City, MD 21043',
+    host: 'Chabad of Ellicott City',
+    phone: '443-676-3837',
+    email: 'info@chabadellicottcity.com',
+    rsvp: 'https://www.chabadellicottcity.com/tools/events/register_cdo/eventid/23756',
+    tag: 'Seniors',
+  },
+  {
+    id: 'main-street',
+    title: 'Main Street Chanukah Celebration',
+    description:
+      'Celebrate in the heart of Historic Main Street with a fire show, live music, crafts, inflatables, traditional Chanukah treats, and Judah the Maccabee. All are welcome — bring the whole family!',
+    date: '12/8/2026',
+    time: '6:00–7:00 PM',
+    location: 'Log Cabin, 8358 Frederick Rd, Ellicott City, MD 21043',
+    mapQuery: '8358 Frederick Rd, Ellicott City, MD 21043',
+    image: '/images/events/mainstreet.jpg',
+    host: 'Chabad of Ellicott City',
+    phone: '443-676-3837',
+    email: 'info@chabadellicottcity.com',
+    rsvp: 'https://www.chabadellicottcity.com/tools/events/register_cdo/eventid/23757',
+    tag: 'Everyone',
+    featured: true,
+  },
+  {
+    id: 'inclusive-lighting',
+    title: '2026 Inclusive Chanukah Candle Lighting',
+    description:
+      'A sensory-friendly candle lighting where everyone belongs — with accommodations so individuals and families of all abilities can experience the joy of Chanukah. Presented by the Chabad of Ellicott City Kindness Hub.',
+    date: '12/9/2026',
+    time: '5:30–6:30 PM',
+    location: "Dorsey's Search Village Center, 4765 Dorsey Hall Dr, Ellicott City, MD 21042",
+    mapQuery: '4765 Dorsey Hall Dr, Ellicott City, MD 21042',
+    image: '/images/events/inclusive.png',
+    host: 'Chabad of Ellicott City',
+    phone: '(240) 426-3404',
+    email: 'rabbi@chabadellicottcity.com',
+    rsvp: 'https://www.chabadellicottcity.com/tools/events/register_cdo/eventid/24397',
+    tag: 'Inclusive',
+  },
+  {
+    id: 'dorsey-search',
+    title: 'Dorsey Search Chanukah Celebration',
+    description:
+      'Light up the night with music, a magic show, crafts, giveaways, inflatables, Judah the Maccabee, and latkes & doughnuts for everyone. A joyful family celebration open to all!',
+    date: '12/9/2026',
+    time: '6:30–7:30 PM',
+    location: "Dorsey's Search Village Center, 4765 Dorsey Hall Dr, Ellicott City, MD 21042",
+    mapQuery: '4765 Dorsey Hall Dr, Ellicott City, MD 21042',
+    image: '/images/events/dorsey.jpg',
+    host: 'Chabad of Ellicott City',
+    phone: '443-676-3837',
+    email: 'info@chabadellicottcity.com',
+    rsvp: 'https://www.chabadellicottcity.com/tools/events/register_cdo/eventid/23752',
+    tag: 'Everyone',
+  },
+  {
+    id: 'turf-valley',
+    title: 'Turf Valley Chanukah Celebration',
+    description:
+      'An exciting evening at Turf Valley Towne Square with live music, an acrobatic show, crafts, festive foods, inflatables, and Judah the Maccabee. Fun for all ages — everyone is welcome!',
+    date: '12/10/2026',
+    time: '6:00–7:00 PM',
+    location: 'Turf Valley Towne Square, 11095 Resort Road, Ellicott City, MD 21042',
+    mapQuery: '11095 Resort Road, Ellicott City, MD 21042',
+    image: '/images/events/turfvalley.jpg',
+    host: 'Chabad of Ellicott City',
+    phone: '443-676-3837',
+    email: 'info@chabadellicottcity.com',
+    rsvp: 'https://www.chabadellicottcity.com/tools/events/register_cdo/eventid/23753',
+    tag: 'Everyone',
+  },
 ];
 
 // Chanukah Houses — community hubs for menorah kits & drop-in celebration.
@@ -156,6 +249,7 @@ export type ChanukahHouse = {
   name: string;
   neighborhood: string;
   address?: string;
+  mapQuery?: string;
   hours?: string;
   blurb: string;
   facebook?: string;
@@ -163,19 +257,22 @@ export type ChanukahHouse = {
 
 export const HOUSES: ChanukahHouse[] = [
   {
-    name: 'River Hill Chanukah House',
-    neighborhood: 'River Hill / Clarksville',
-    address: undefined, // TODO: confirm address
-    hours: undefined, // TODO: confirm open hours
+    name: 'Ellicott City Chanukah House',
+    neighborhood: 'Chabad of Ellicott City',
+    address: '9785 Old Frederick Road, Ellicott City, MD 21042',
+    mapQuery: '9785 Old Frederick Road, Ellicott City, MD 21042',
+    hours: 'Sat, Dec 5 – Thu, Dec 10 · 5:00–7:30 PM nightly',
     blurb:
-      'Drop by the River Hill Chanukah House for menorah lightings, latkes, dreidels, and a warm community welcome throughout the eight nights.',
+      'Celebrate at the Ellicott City Chanukah House — nightly menorah lightings, holiday treats, crafts for the kids, and the warm joy of Chanukah with neighbors.',
   },
   {
-    name: 'Ellicott City Chanukah House',
-    neighborhood: 'Ellicott City',
-    address: undefined, // TODO: confirm address
-    hours: undefined, // TODO: confirm open hours
+    name: 'River Hill Chanukah House',
+    neighborhood: 'River Hill, Columbia',
+    address: '6424 Empty Song Road, Columbia, MD 21044',
+    mapQuery: '6424 Empty Song Road, Columbia, MD 21044',
+    hours: 'See their Facebook page for nightly times',
     blurb:
-      'Celebrate at the Ellicott City Chanukah House — nightly lightings, holiday treats, crafts for the kids, and the joy of Chanukah with neighbors.',
+      'Maryland’s largest Chanukah light display — thousands of lights and dozens of inflatables lighting up the neighborhood all eight nights. Drive or walk by and soak in the glow!',
+    facebook: 'https://www.facebook.com/p/River-Hill-Chanukah-100071257385944/',
   },
 ];

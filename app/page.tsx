@@ -1,6 +1,5 @@
 import Link from 'next/link';
 import Countdown from '@/components/Countdown';
-import Menorah from '@/components/Menorah';
 import EventCard from '@/components/EventCard';
 import { EVENTS } from '@/lib/events';
 import { CHANUKAH_DATES, DONATE_URL, SITE_TAGLINE } from '@/lib/site';
@@ -33,9 +32,17 @@ export default function HomePage() {
             Public menorah lightings, parties, and celebrations for every age — all are welcome.
           </p>
 
-          {/* Menorah — hero shows a fully-lit chanukiah for a festive glow */}
+          {/* Hero video */}
           <div className="animate-fade-in mt-12 mb-10">
-            <Menorah force={8} />
+            <div className="mx-auto aspect-video w-full max-w-3xl overflow-hidden rounded-2xl border border-glow/30 shadow-glow-lg">
+              <iframe
+                src="https://www.youtube-nocookie.com/embed/Ay8U89aJcfk?autoplay=1&mute=1&loop=1&playlist=Ay8U89aJcfk&playsinline=1&rel=0&modestbranding=1"
+                title="Howard County Chanukah"
+                className="h-full w-full"
+                allow="autoplay; accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowFullScreen
+              />
+            </div>
           </div>
 
           {/* Countdown */}

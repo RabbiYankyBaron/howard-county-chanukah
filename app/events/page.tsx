@@ -13,14 +13,11 @@ function sortKey(dateStr: string, time: string): number {
   const d = parseMDY(dateStr);
   if (!d) return 0;
   // parse "4:15 PM"
-  const m = time.match(/(\d{1,2}):(\d{2})\s*(AM|PM)/i);
-  let h = 12;
-  let min = 0;
-  if (m) {
-    h = Number(m[1]) % 12;
-    min = Number(m[2]);
-    if (/PM/i.test(m[3])) h += 12;
-  }
+  const tm = time.match(/(\d{1,2}):(\d{2})/); // first time in the string (handles ranges)
+  const mer = time.match(/(AM|PM)/i); // first meridiem in the string
+  let h = tm ? Number(tm[1]) % 12 : 12;
+  const min = tm ? Number(tm[2]) : 0;
+  if (mer && /PM/i.test(mer[1])) h += 12;
   return new Date(d.getFullYear(), d.getMonth(), d.getDate(), h, min).getTime();
 }
 
