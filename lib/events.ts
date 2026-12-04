@@ -35,22 +35,6 @@ export const EVENTS: ChanukahEvent[] = [
     tag: 'Young Professionals',
   },
   {
-    id: 'chanuka-pajamaka',
-    title: 'Chanuka Pajamaka',
-    description:
-      'A fun second-night family celebration — food, crafts, games and more. Come dressed in your favorite pajamas!',
-    date: '12/5/2026',
-    time: '6:00 PM',
-    location: 'Lubavitch Center, 770 Howes Ln, Columbia, MD 21044',
-    mapQuery: '770 Howes Ln, Columbia, MD 21044',
-    image: '/images/events/pajamaka.jpeg',
-    host: 'Chabad Lubavitch of Howard County',
-    phone: '(410) 370-2397',
-    email: 'info@jewishhowardcounty.com',
-    rsvp: 'https://www.jewishhowardcounty.com/tools/events/register_cdo/eventid/24424',
-    tag: 'Families',
-  },
-  {
     id: 'chanukah-on-ice',
     title: 'Chanukah on Ice',
     description:
