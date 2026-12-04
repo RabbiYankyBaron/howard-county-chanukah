@@ -7,9 +7,9 @@ export const SITE_URL = 'https://www.howardcountychanukah.com';
 // Chanukah 2026 window, human-readable.
 export const CHANUKAH_DATES = 'December 4–12, 2026';
 
-// Primary donate destination (Chabad of Ellicott City).
-// TODO: confirm exact donate URL with the team.
-export const DONATE_URL = 'https://www.chabadellicottcity.com/donate';
+// Primary donate destination (Chabad Lubavitch of Howard County).
+export const DONATE_URL =
+  'https://www.jewishhowardcounty.com/templates/donate_cdo/aid/4970020/jewish/Donate.htm';
 
 // Main point of contact.
 export const CONTACT_NAME = 'Rabbi Yanky Baron';
@@ -23,6 +23,6 @@ export const POWERED_BY = 'Chabad Lubavitch of Howard County';
 
 // Social / external pages. TODO: confirm/replace placeholders.
 export const SOCIAL = {
-  facebook: 'https://www.facebook.com/ChabadEllicottCity',
-  instagram: 'https://www.instagram.com/chabadellicottcity',
+  facebook: 'https://www.facebook.com/lubavitchHC/',
+  instagram: 'https://www.instagram.com/jewishellicottcity/',
 };

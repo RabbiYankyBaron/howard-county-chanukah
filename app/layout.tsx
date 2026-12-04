@@ -37,10 +37,21 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'en_US',
+    url: 'https://www.howardcountychanukah.com',
     siteName: 'Howard County Chanukah',
     title: 'Howard County Chanukah 2026',
     description:
       'Celebrate all eight nights of Chanukah across Howard County — Dec 4–12, 2026.',
+    images: [
+      { url: '/og.png', width: 1200, height: 630, alt: 'Howard County Chanukah 2026' },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Howard County Chanukah 2026',
+    description:
+      'Celebrate all eight nights of Chanukah across Howard County — Dec 4–12, 2026.',
+    images: ['/og.png'],
   },
   robots: { index: true, follow: true },
 };
