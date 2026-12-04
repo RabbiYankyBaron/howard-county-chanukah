@@ -32,11 +32,11 @@ export default function HomePage() {
             Public menorah lightings, parties, and celebrations for every age — all are welcome.
           </p>
 
-          {/* Hero video */}
-          <div className="animate-fade-in mt-12 mb-10">
-            <div className="mx-auto aspect-video w-full max-w-3xl overflow-hidden rounded-2xl border border-glow/30 shadow-glow-lg">
+          {/* Hero video — full width across the page, autoplay muted + looping */}
+          <div className="animate-fade-in relative left-1/2 mt-12 w-screen -translate-x-1/2">
+            <div className="aspect-video w-full overflow-hidden border-y border-glow/25 bg-black">
               <iframe
-                src="https://www.youtube-nocookie.com/embed/Ay8U89aJcfk?autoplay=1&mute=1&loop=1&playlist=Ay8U89aJcfk&playsinline=1&rel=0&modestbranding=1"
+                src="https://www.youtube-nocookie.com/embed/Ay8U89aJcfk?autoplay=1&mute=1&loop=1&playlist=Ay8U89aJcfk&playsinline=1&rel=0&modestbranding=1&controls=1"
                 title="Howard County Chanukah"
                 className="h-full w-full"
                 allow="autoplay; accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
