@@ -225,6 +225,22 @@ export const EVENTS: ChanukahEvent[] = [
     rsvp: 'https://www.chabadellicottcity.com/tools/events/register_cdo/eventid/23753',
     tag: 'Everyone',
   },
+  {
+    id: 'river-hill-grand-lighting',
+    title: 'River Hill Grand Menorah Lighting',
+    description:
+      'A giant menorah lighting and Chanukah festival for the whole community in River Hill. Free admission!',
+    date: '12/7/2026',
+    time: '6:30 PM',
+    location: 'River Hill Village Center, 6050 Daybreak Cir, Clarksville, MD 21029',
+    mapQuery: '6050 Daybreak Cir, Clarksville, MD 21029',
+    image: '/images/events/riverhill-lighting.jpg',
+    host: 'Chabad of Clarksville',
+    phone: '443-474-0340',
+    email: 'rabbi@chabadclarksville.org',
+    rsvp: 'https://www.chabadclarksville.org',
+    tag: 'Everyone',
+  },
 ];
 
 // Chanukah Houses — community hubs for menorah kits & drop-in celebration.
