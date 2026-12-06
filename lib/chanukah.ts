@@ -70,3 +70,55 @@ export function dateBadgeParts(dateStr: string): { weekday: string; month: strin
     day: String(d.getDate()),
   };
 }
+
+/** How many candles we light "tonight" — by calendar date in ET (anticipatory). */
+export function candlesTonight(now: Date = new Date()): number {
+  const today = now.toLocaleDateString('en-CA', { timeZone: 'America/New_York' }); // YYYY-MM-DD
+  const nights = [
+    '2026-12-04', '2026-12-05', '2026-12-06', '2026-12-07',
+    '2026-12-08', '2026-12-09', '2026-12-10', '2026-12-11',
+  ];
+  return nights.filter((d) => d <= today).length;
+}
+
+// --- Event time parsing (times are Eastern; December 2026 is EST, -05:00) ---
+
+type HM = { h: number; min: number };
+
+function parseTimeRange(timeStr: string): { start: HM; end: HM | null } {
+  const toks = Array.from((timeStr || '').matchAll(/(\d{1,2}):(\d{2})\s*(AM|PM)?/gi));
+  if (!toks.length) return { start: { h: 12, min: 0 }, end: null };
+  const mers = toks.map((t) => (t[3] ? t[3].toUpperCase() : null));
+  const fallback = mers.filter(Boolean).pop() || 'PM';
+  const conv = (t: RegExpMatchArray, mer: string | null): HM => {
+    let h = Number(t[1]) % 12;
+    if ((mer || fallback) === 'PM') h += 12;
+    return { h, min: Number(t[2]) };
+  };
+  return {
+    start: conv(toks[0], mers[0]),
+    end: toks[1] ? conv(toks[1], mers[1]) : null,
+  };
+}
+
+function isoEST(d: Date, h: number, min: number): string {
+  const p = (n: number) => String(n).padStart(2, '0');
+  return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}T${p(h)}:${p(min)}:00-05:00`;
+}
+
+/** Absolute start time (ms) of an event, interpreting its time as Eastern. */
+export function eventStartMs(dateStr: string, timeStr: string): number {
+  const d = parseMDY(dateStr);
+  if (!d) return 0;
+  const r = parseTimeRange(timeStr);
+  return new Date(isoEST(d, r.start.h, r.start.min)).getTime();
+}
+
+/** Absolute end time (ms): parsed range end, else start + 2.5h. */
+export function eventEndMs(dateStr: string, timeStr: string): number {
+  const d = parseMDY(dateStr);
+  if (!d) return 0;
+  const r = parseTimeRange(timeStr);
+  if (r.end) return new Date(isoEST(d, r.end.h, r.end.min)).getTime();
+  return eventStartMs(dateStr, timeStr) + 2.5 * 3600 * 1000;
+}

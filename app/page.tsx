@@ -1,13 +1,13 @@
 import Link from 'next/link';
 import Countdown from '@/components/Countdown';
 import HeroVideo from '@/components/HeroVideo';
-import EventCard from '@/components/EventCard';
+import EventsList from '@/components/EventsList';
 import { EVENTS } from '@/lib/events';
 import { CHANUKAH_DATES, DONATE_URL, SITE_TAGLINE } from '@/lib/site';
 import MenorahIcon from '@/components/MenorahIcon';
 
 export default function HomePage() {
-  const featured = EVENTS.filter((e) => e.featured).slice(0, 4);
+  const nowIso = new Date().toISOString();
 
   return (
     <>
@@ -59,19 +59,17 @@ export default function HomePage() {
       <section className="relative py-20 md:py-24">
         <div className="container-x">
           <div className="flex flex-col items-center text-center">
-            <span className="section-label">Eight Nights of Light</span>
-            <h2 className="section-title">Celebrations across the county</h2>
+            <span className="section-label">What’s Coming Up</span>
+            <h2 className="section-title">Next celebrations</h2>
             <div className="divider-glow mx-auto" />
             <p className="max-w-2xl text-cream/60">
-              From ice skating to gelt drops to cozy house parties — there’s a way for everyone to
-              celebrate Chanukah this year.
+              The upcoming lightings and parties across the county — soonest first. RSVP and come
+              share the light.
             </p>
           </div>
 
-          <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {featured.map((event) => (
-              <EventCard key={event.id} event={event} />
-            ))}
+          <div className="mt-12">
+            <EventsList events={EVENTS} nowIso={nowIso} limit={6} />
           </div>
 
           <div className="mt-12 text-center">

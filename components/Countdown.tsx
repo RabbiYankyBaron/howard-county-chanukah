@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import { FIRST_CANDLE_ISO, LAST_DAY_ISO, candlesLit } from '@/lib/chanukah';
+import { FIRST_CANDLE_ISO, LAST_DAY_ISO, candlesTonight } from '@/lib/chanukah';
 
 type TimeLeft = { days: number; hours: number; minutes: number; seconds: number };
 
@@ -36,7 +36,7 @@ export default function Countdown() {
 
   // During Chanukah
   if (now >= firstCandle && now <= lastDay) {
-    const lit = candlesLit(new Date(now));
+    const lit = candlesTonight(new Date(now));
     return (
       <div className="inline-flex flex-col items-center gap-2 rounded-3xl border border-glow/30 bg-night-900/60 px-8 py-6 backdrop-blur">
         <p className="text-xs font-bold uppercase tracking-[0.22em] text-glow">Chag Chanukah Sameach!</p>
